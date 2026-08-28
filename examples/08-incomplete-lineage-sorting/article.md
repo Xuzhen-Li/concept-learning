@@ -16,6 +16,10 @@ tags: [biology, evolution, incomplete-lineage-sorting, phylogeny, population-gen
 
 ## English Summary
 
+![物种树与一例不一致的基因树](figures/species-tree-vs-gene-tree.png)
+
+_自制示意。源站配图仍在 [Venema 2013](https://biologos.org/articles/incomplete-lineage-sorting)，不复制进本仓库。_
+
 Incomplete lineage sorting explains why some gene trees conflict with a species tree: ancestral variation can persist through speciation and sort differently, revealing both evolutionary history and ancestral effective population size.
 
 在本系列前面的几篇文章中，我们考察了比较近缘基因组时看到的总体模式，也看到了多个数据集如何整齐地符合同一棵家谱或系统发育树（phylogeny）。在本文中，我们将进一步理解系统发育关系，以及为什么基因组中的某些特征与它们的家谱不一致，实际上是**预期会出现的**。

@@ -6,9 +6,10 @@ A `translate-next` case: Chinese reader-clean lesson from a listed English sourc
 
 Source / 源文: [BioLogos, Dennis Venema, 2013](https://biologos.org/articles/incomplete-lineage-sorting)
 
-This repo ships the Chinese lesson only. Source-site figures stay at the original URL.
+Chinese lesson plus one original species-tree / gene-tree diagram. Source-site figures stay at the original URL.
 
-本仓库只放中文成稿。源站配图仍在原文链接，不复制进仓库。
+中文成稿加一张自制物种树/基因树示意。源站配图仍在原文，不复制进仓库。
 
 - [article.md](article.md) — reader-clean Chinese lesson / 中文读者稿
-- [preview.png](preview.png) — opening screenshot / 开头截图
+- [figures/species-tree-vs-gene-tree.png](figures/species-tree-vs-gene-tree.png) — original diagram / 自制示意
+- [preview.png](preview.png) — illustrated opening / 图文开头
